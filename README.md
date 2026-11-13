@@ -42,7 +42,7 @@
 <p align="justify">
 Md. Shakil Hossain received his Bachelor's and Master’s degrees in Information and Communication Technology, from the <a href="https://web.iitju.edu.bd/" target="_blank">Institute of Information Technology</a>, <a href="https://www.juniv.edu/" target="_blank">Jahangirnagar University</a>, Savar, Dhaka, Bangladesh, in 2022 and 2024.
 
-His father is a farmer, and his mother is a housewife. He is the youngest among three children in the family. Buying books is his hobby. Established a family library called "<a href="https://sites.google.com/view/shakiliitju/my-library" target="_blank">In Search of Truth</a>" with the collected books. Now his library number of books is 200+. He loves to read and teach others.
+His father is a farmer, and his mother is a housewife. He is the youngest among three children in the family. Buying books is his hobby. Established a family library called "<a href="https://shakiliitju.github.io/Sotter-Sondhane-Library/" target="_blank">Sotter Sondhane Library</a>" with the collected books. Now his library number of books is 200+. He loves to read and teach others.
 
 His excelled in various courses, such as Advance Machine Learning, Applied Cyber Security, Artificial Intelligence, Claude Computing, Big Data Analytics, Internet of Things, Software Engineering, Computer Networks, Advanced Wireless and Cellular Communications, Telecommunication Systems, and Internet Technology, consistently delivering remarkable performances and displaying a deep passion for research. 
 
